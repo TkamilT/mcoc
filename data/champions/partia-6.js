@@ -1,0 +1,78 @@
+// Opisy własne na podstawie danych z wiki i oficjalnych opisów. Liczby: 6★, najwyższa ranga, sygnatura 200.
+{
+const W = (...a) => KODEKS.wpis(...a);
+
+W("Domino","Losuje siłę ciosów, a po przebudzeniu przeciwnik płaci zdrowiem za każdą nieudaną zdolność.",
+"Neena Thurman, najemniczka z X-Force, której moc nagina prawdopodobieństwo na jej korzyść.",
+["Obrażenia za nieudane zdolności","Bleed przeciwnika często działa tylko 1 s","Skill zawsze ma pecha"],
+["Postacie Tech","Przeciwnicy z pewnymi zdolnościami","Dużo losowości"],
+{"Zawsze":["Przeciwnik traci 250 szansy na krytyk, a Domino tyle zyskuje. Jego Ability Accuracy spada o 15%.","Jego Bleed na niej ma 50% szans zniknąć po 1 s i dać jej 10% mocy.","Nieudana własna zdolność podnosi jej Ability Accuracy o 10% na 8 s."],
+"Losowe premie":["Cios może zyskać do 1717 ataku i do 1500 siły krytyka. Najlepszy wynik obu daje Stun na 1 do 3 s.","Parry z dobrym wynikiem to idealny blok i 10% mocy.","Ciężki atak w ogłuszonego ma +4292 ataku."],
+"Lucky i Unlucky":["Po zapełnieniu paska po 30% szans na każdy, więcej przy wysokim combo.","Lucky wzmacnia krytyki i blok oraz daje 10% szans na Evade.","Unlucky zabiera 35% Ability Accuracy, Evade i Dexterity. Skill ma go zawsze, Tech nigdy."]},
+["Trafienia mają 25% szans na Bleed 4721. Lucky odnawia Stun i Bleed, a Unlucky dodaje 858 ataku za każdą sekundę od poprzedniego specjala.","Trafienia mają 25% szans na Bleed 10 301. Unlucky dodaje Taunt, który zabiera 20% ataku.","74% szans na Bleed 10 301. Lucky dodaje atak za każdy krytyk w walce, do 100."],
+"Nieudana zdolność przeciwnika zadaje mu do 2575 obrażeń w 1,5 s. Kolejne szybkie wyzwolenia są chwilowo słabsze.",
+[["Red Hulk","Ciężki atak podpala za tyle, ile sam zadał."],["Masacre","Jej debuffy trwają o 1 s dłużej."],["Cable","Na start ma Lucky albo przeciwnik Unlucky na 7 s."],["Colossus, Wolverine","5% szybsza moc dla składu."]],
+["Postacie Skill","Przeciwnicy z wieloma zdolnościami od ciosów","Przeciwnicy z Bleed"],
+["Utrzymuj wysokie combo.","Przekraczaj progi mocy przy dużym combo, bo rośnie szansa na Lucky i Unlucky.","Gdy przeciwnik ma Unlucky, użyj SP1, najlepiej długo po poprzednim specjalu.","Po Stun uderz ciężkim atakiem."],
+{good:[["Blade","Bleed na niej często znika","w"],["Postacie Skill","zawsze mają Unlucky","w"]],bad:[["Vision","robot Tech, bez Bleed i z pewnymi zdolnościami","w"],["Postacie Tech","nigdy nie mają Unlucky","w"]]});
+
+W("Omega Red","Wystarczy, że stoi blisko: zarodniki śmierci same się zbierają, a po przebudzeniu same zabijają.",
+"Arkady Rossovich, radziecki superżołnierz z mackami i śmiercionośną aurą.",
+["Obrażenia bez trafiania","Bleed na nim słabszy o 90%, a Poison nie działa","Utrudnia Purify"],
+["Roboty zbierają zarodniki 4 razy wolniej","Trzeba stale trzymać się blisko","Bez sygnatury jest dużo słabszy"],
+{"Death Spores":["Z bliska jeden co 0,5 s, do 10. Z daleka szybko znikają, chyba że przeciwnik ma Degeneration.","Każdy zabiera 118 pancerza i 10% skuteczności Purify."],
+"Death Field":["Działa, gdy Omega Red ma na sobie Bleed, oraz po SP2.","Każdy zarodnik zadaje wtedy 150 na sekundę, a limit rośnie do 30."],
+"Ciężki atak":["Degeneration na 7 s: 624 obrażeń za każdy zarodnik. Zatrzymuje też spadanie zarodników."],
+"Macki":["Trafienie mackami na 0,2 s wyłącza zwrotne Degeneration i obrażenia bezpośrednie."]},
+["Zabiera wszystkie zarodniki i za każdy kradnie 337 zdrowia.","Włącza Death Field na 10 s.","Za każdy zarodnik kradnie 582 zdrowia i 3,3% obecnej mocy w 3 s."],
+"Przy 10 lub więcej zarodnikach zadaje 3326 obrażeń na sekundę. Macki mają 30% szans być Unblockable.",
+[["Red Skull, Red Hulk","Parry dodaje zarodnik, nawet do 30."],["Deadpool (X-Force), Sabretooth","Zarodniki rosną o 30% szybciej i dłużej się trzymają."],["Mephisto, Void","Death Field mocniejszy o 10%."],["Wolverine, Colossus","4% siły krytyka za każdy zarodnik."]],
+["Przeciwnicy z Bleed i Poison","Przeciwnicy z obrażeniami zwrotnymi","Bossowie o dużym zdrowiu"],
+["Podejdź i rób Parry, zamiast odskakiwać.","Dojdź do 10 zarodników.","Uderz ciężkim atakiem, żeby Degeneration je utrzymało.","SP2 używaj po ofensywę, a SP1, gdy trzeba się wyleczyć."],
+{tips:["SP1 i SP3 zabierają zarodniki, więc przerywają obrażenia z sygnatury."],good:[["Postacie z Bleed","same włączają mu Death Field","w"]],bad:[["Roboty","zarodniki działają 4 razy wolniej","w"]]});
+
+W("Emma Frost","Gdy ma mniej mocy, jest twardym diamentem, a gdy ma więcej, telepatką, której nie da się uniknąć.",
+"Biała Królowa Hellfire Club, a później nauczycielka X-Men. Czyta w myślach i zmienia ciało w diament.",
+["Telepatka ignoruje Evade","Ogromna lista odporności w diamencie","Odwraca sterowanie podczas specjali"],
+["Armor Break wyrzuca ją z diamentu","Psychic Shielding","Forma zależy od pasków mocy"],
+{"Kiedy zmienia formę":["O jeden pasek więcej od przeciwnika: telepatka. O jeden mniej: diament. Walkę zaczyna w diamencie."],
+"Diament":["Odporny na Stun, Bleed, Poison, Incinerate, Shock, Frostbite, Coldsnap, Fatigue, Concussion i Exhaustion.","1841 pancerza i odporności fizycznej oraz 2250 odporności na krytyki.","Parry daje Prowess, a zatrzymany Bleed, Incinerate lub Shock dwa. Limit 5."],
+"Telepatka":["Każdy Prowess to 397 szansy na krytyk i 46 jego siły. Trwają 7 s, limit 10.","Krytyk dodaje Prowess i odnawia resztę."],
+"Ciężki atak":["W diamencie daje jej o połowę więcej mocy, a przeciwnikowi o 80% mniej. Jako telepatka nakłada Taunt na 5 s."]},
+["Power Sting na 8 s: specjal przeciwnika kosztuje go 3742.","Concussion na 8 s: Ability Accuracy niższa o 50%.","Przeciwnik zyskuje o 75% mniej mocy przez 8 s."],
+"Jako telepatka na 3 s zmienia się w diament, gdy cios zabrałby ponad 5% zdrowia. Podczas jej specjali sterowanie przeciwnika jest odwrócone, z wyjątkiem #Psychic Shielding.",
+[["Phoenix","Dostaje podwójne Prowess."],["Colossus","Diament wraca już przy równym pasku mocy."],["Cyclops (New Xavier School), Cyclops (Blue Team)","Trafia krytycznie także w blok."],["Sentinel","15% więcej ataku w diamencie."]],
+["Przeciwnicy z Evade","Nody z debuffami w pierwszej fazie walki","Kontrola specjali"],
+["W diamencie rób Parry i ciężki atak: szybko dogonisz przeciwnika mocą.","Po przejściu w telepatkę bij krytykami do 10 Prowess.","Specjal użyj z pełnymi Prowess, bo i tak potem znikną.","Uważaj na zmianę formy, gdy stracisz przewagę mocy."],
+{tips:["Specjale zadają True Damage, więc pancerz ich nie zatrzyma."],good:[["Postacie z Evade","forma telepatki je ignoruje","w"]],bad:[["Postacie z Armor Break","wyłączają diament","w"],["Postacie #Psychic Shielding","nie działa na nie odwrócone sterowanie","w"]]});
+
+W("Havok","Ładuje plazmę sam, nawet stojąc. Nadmiar wybucha na przeciwniku, a ładunki wzmacniają specjale.",
+"Alex Summers, młodszy brat Cyclopsa, który pochłania energię i oddaje ją w falach plazmy.",
+["Średnie i ciężkie ciosy bez kontaktu","Odporny na Incinerate i bardzo odporny na energię","Moc rośnie bez walki"],
+["Armor Up przeciwnika","Power Drain i Power Burn","Trzeba planować ładunki"],
+{"Plasma Charge (maks. 10)":["Jeden co 5 s. Obrażenia od energii i otrzymany krytyk dodają następny.","Power Lock podwaja tempo, a Power Drain i Power Burn zabierają wszystko."],
+"Plasma Build Up":["Każdy ładunek ponad limit trafia na przeciwnika. Bleed na Havoku także dodaje jeden.","Przy 11 wybuchają wszystkie: 575 za sztukę. Purify podnosi to do 1532.","Armor Up chroni przeciwnika przed wybuchem."],
+"Prowess":["Ładowanie ciężkiego ataku zamienia 2 ładunki w 10% siły specjala, do 5 razy.","Specjal zamienia jeszcze do 5. Przy 7 staje się Unblockable."],
+"Moc":["2,5% paska na sekundę, ale z ciosów o 25% mniej."],
+"Ciężki atak":["Debuff na 10 s: 192 obrażeń za każdy Build Up."]},
+["Przez 9 s ładuje dodatkowo jeden ładunek na sekundę.","+6703 ataku, jeśli przeciwnik nie ma Armor Up.","Wszystkie ładunki w Prowess, +1532 ataku za każdy i wybuch Build Up po Purify."],
+"Każdy zdobyty ładunek ma 55% szans dać następny.",
+[["Cyclops (New Xavier School), Cyclops (Blue Team), Mister Sinister","2 ładunki po każdym specjalu."],["Nightcrawler, Wolverine","Każde obrażenie od energii ma 10% szans na ładunek."],["Captain America, Wasp","Parry daje ładunek."]],
+["Przeciwnicy karzący za kontakt","Obrażenia od energii","Atak z dystansu"],
+["Zbierz 10 ładunków, unikając walki na siłę.","Użyj SP1, żeby zasypać przeciwnika Build Up.","Naładuj ciężki atak po Prowess.","Zakończ SP2, gdy nie ma na nim Armor Up."],
+{good:[["Electro, Korg, Attuma","średnie ciosy bez kontaktu omijają ich zwrotne obrażenia","w"],["Magik","dobrze znosi jej obrażenia od energii","w"]],bad:[["Postacie Tech z Armor Up lub Power Drain","wyłączają wybuchy i ładunki","w"]]});
+
+W("Mister Sinister","Sam się okalecza, a potem przerzuca rany na przeciwnika. Z krytyków leczy się prawie natychmiast.",
+"Nathaniel Essex, wiktoriański genetyk, który dla badań oddał się Apocalypse.",
+["Odzyskuje 70% obrażeń z krytyków","Blokuje specjale Unblockable","Zbiera premie przez cały quest"],
+["Heal Block","Roboty","Własne Bleed trzeba umieć prowadzić"],
+{"Obrona":["Odporny na Taunt i odwrócone sterowanie, a Bleed na nim ma zerową siłę.","Parry daje 250 bloku, do 5 razy.","Leczenia nie da się osłabić, a każdy cios w combo przeciwnika wzmacnia je o 1%, do 50%."],
+"Ciężki atak":["Ładowanie zatrzymuje na przeciwniku obrażenia w czasie, Stun, Concussion i Power Steal.","Po 1 s daje 30% Vicious na 8 s.","Po 2 s przez 7 s nakłada na siebie Bleed co 0,7 s."],
+"Skill":["Każde Purify obniża skuteczność następnego o 25%."]},
+["Przerzuca swoje rany na przeciwnika jako Degeneration 3811 w 6 s każde, nawet przez blok. Nie działa na #Robot.","Concussion 100% na 6 s i Stun 2,5 s, Concussion także przez blok.","Concussion na 12 s i kradzież 20% mocy."],
+"Pokonany przeciwnik daje premię klasy do końca questu, najwyżej 3 z klasy i 10 razem: Mutant 30% siły specjala, Skill 562 krytyka, Science 20% leczenia, Mystic 20% mocy, Cosmic 1270 ataku. Każdą walkę zaczyna też z 3 losowymi.",
+[["M.O.D.O.K., Kingpin, Ultron","Po specjalu przeciwnik dostaje Power Lock na 6 s."],["Cable","Mutanci zaczynają z losową premią 25%."],["Magneto, Magneto (House of X)","20% Fury dla Mutantów w walce ze słabszej klasy."],["Cyclops (New Xavier School), Cyclops (Blue Team), Phoenix","Specjal daje True Strike i więcej krytyków."]],
+["Postacie Skill","Specjale Unblockable","Nody z krytykami przeciwnika","Długie questy"],
+["Przytrzymaj ciężki atak 2 s, żeby nałożyć na siebie Bleed.","Zbierz ich dużo przez 7 s.","Użyj SP1 i przerzuć je na przeciwnika.","Ładowaniem kolejnych ciężkich ataków zatrzymuj Degeneration."],
+{good:[["Skill z Purify","coraz trudniej im się oczyścić","w"]],bad:[["Roboty","nie da się na nie przerzucić ran","w"],["Postacie z Heal Block","zatrzymują jego leczenie","w"]]});
+}

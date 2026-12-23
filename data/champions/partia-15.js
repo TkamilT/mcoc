@@ -1,0 +1,77 @@
+// Opisy własne na podstawie danych z wiki i oficjalnych opisów. Liczby: 6★, najwyższa ranga, sygnatura 200.
+{
+const W = (...a) => KODEKS.wpis(...a);
+
+W("Misty Knight","Zbiera dwa rodzaje ładunków. Gdy są równe, dostaje krytyki, Unblockable i dużo więcej.",
+"Mercedes Knight, detektyw z Nowego Jorku z bioniczną ręką, przyjaciółka Iron Fista.",
+["Coldsnap wyłącza Evade","Zdejmuje debuffy","Dobrze dopasowana do Science"],
+["Nierówne ładunki osłabiają ją","Kary za Purify","Odporność na Coldsnap"],
+{"Ładunki (po 12)":["Anti-Metal: 2 za Parry i 1 za serię zakończoną lekkim. Każdy to 3% szans zdjąć debuff.","Cryogenic: 2 za unik i 1 za serię zakończoną średnim. Każdy to 1% szans na Evade.","Przeciw Science Parry i unik dają po 3. Ciężki atak podnosi niższy ładunek o 3, jeśli różnica wynosi co najmniej 3."],
+"Equilibrium, czyli równowaga":["Od 3: na 14 s 70 szansy na krytyk za ładunek.","Od 6: Unblockable na 6 s.","Od 9: same krytyki przez 6 s. Dwa ostatnie mają 6 s przerwy."],
+"Zawsze":["Działa tak, jakby miała pierwszy poziom Parry i Dexterity. Własne mistrzostwa dają po 2 ładunki na start."]},
+["Zużywa Anti-Metal: +916 ataku za każdy. Od 6 Unblockable, od 9 Armor Break 964 na 16 s.","Zużywa Cryogenic: Coldsnap 9162 w 14 s. Zwykłe ciosy nakładają wtedy Frostbite, a na końcu każdy zadaje 1237. Od 6 także Stun 2 s.","Od razu 12 i 12 ładunków oraz 35% szybsza moc na 14 s."],
+"Co około 27 s na 18 s dostaje efekt przeciw klasie. Science: zdejmuje wszystkie debuffy. Skill: Fury za Bleed na niej. Cosmic: słabsza obrona za buffy. Mystic: wolniejsza moc. Tech: pasywny Armor Break z SP1. Na Mutantów nie działa.",
+[["Human Torch","Po 2 dodatkowe ładunki na start."],["Elsa Bloodstone","Może wzmocnić Coldsnap o 50%."],["Valkyrie","Wydanie ładunków zatrzymuje premie równowagi na 11 s."],["Kate Bishop, Iceman, Emma Frost","Nieudany Evade kończy się Frostbite."]],
+["Science z debuffami","Przeciwnicy z Evade","Przeciwnicy, którzy dużo blokują"],
+["Równo rób Parry i uniki.","Dojdź do 9 i 9 dla krytyków i Unblockable.","Użyj SP2 i bij, żeby nałożyć jak najwięcej Frostbite.","Wyrównaj ładunki ciężkim atakiem."],
+{good:[["Science","więcej ładunków i zdejmowanie debuffów","w"]],bad:[["Iceman","odporny na Coldsnap","w"],["Postacie karzące Purify","trafiają w jej ochronę","w"]]});
+
+W("Black Cat","Podrzuca i odbiera wizytówkę. Każda wymiana wzmacnia combo i krytyki, a combo osłabia obronę przeciwnika.",
+"Felicia Hardy, mistrzyni włamań i stara znajoma Spider-Mana.",
+["Obrona przeciwnika słabsza do 60%","Krytyczny Bleed w SP2","Combo chronione przez cały quest"],
+["Utrata combo","Odporność na Bleed","Postacie odporne na obniżanie Ability Accuracy"],
+{"Calling Card":["Na początku ma ją przeciwnik. Odbierasz ją przechwyceniem, ciosem w stojącego lub ukaraniem ataku. Każde trafienie ciężkiego oddaje ją z powrotem.","Każda wymiana daje combo i 118 siły krytyka na 13 s, pomnożone przez liczbę wymian w walce."],
+"The Heist (45 s)":["Na końcu z kartą u Black Cat: 50% mocniejsze obrażenia w czasie na 15 s.","Z kartą u przeciwnika: Sabotage na 15 s, 40% słabsza obrona i 2536 za każdą nieudaną zdolność."],
+"Pech":["Każdy cios w combo osłabia obronę o 2%, przeciw Science o 4%, najwyżej o 60%.","Nieudana przez to zdolność zatrzymuje jej efekty na 1,8 s."],
+"Krytyk":["Bleed 922 w 7 s."]},
+["Bez karty zdejmuje do 3 debuffów albo chroni przed następnym. Z kartą oddaje ją i wydłuża Heist o 9 s.","Krytyk rośnie z combo obu stron, a Bleed 2767 korzysta z siły krytyka. Kończy Heist.","Przeciwnik przez 13 s jest agresywny i ma o 60% słabsze atakujące zdolności. Odnawia Heist."],
+"Na cały quest 9 ochron combo, zużywanych po ciosach. Każda daje 11% szans uniknąć ciosu w biegu.",
+[["Domino, Longshot","Zaczyna z 40 combo."],["Shocker, Ant-Man","Trafienia odbierające kartę są krytyczne."],["Sabretooth, Black Panther, Black Panther (Civil War), Killmonger","Bleed rośnie z combo, do 50%."],["Spider-Man (Classic), Spider-Man (Symbiote)","Po Heist 10% szans na Evade za każdego bohatera #Spider-Verse."]],
+["Science ze zdolnościami obronnymi","Agresywne przechwytywanie","Długie questy"],
+["Przechwyć i odbierz kartę.","Oddaj ją ciężkim atakiem i odbierz znowu.","Dojdź do 30 combo dla pełnego pecha.","Pod koniec Heist miej kartę u siebie i użyj SP2."],
+{bad:[["Postacie odporne na Bleed","zostają im tylko ciosy","w"],["Postacie z Purify","skracają Bleed","w"]]});
+
+W("Valkyrie","Specjalnie bije w blok. Combo potrafi jej rosnąć albo spadać, a oba kierunki coś dają.",
+"Brunnhilde, dawna przywódczyni Valkyrior, dziś królowa Nowego Asgardu.",
+["Obrażenia i moc przez blok","Zdejmuje debuffy bez obrażeń","Odporna na Stun po przebudzeniu"],
+["Idealny blok i Auto-Block","Odporność na Bleed","Utrata combo"],
+{"Kierunek combo":["Seria zakończona lekkim odwraca licznik: ciosy go zmniejszają. Zakończona średnim przywraca rośnięcie.","W górę przez wielokrotność 10: Pierce 1321, do 3. W dół: Bulwark 750, do 3.","Zużyty lub usunięty wraca jako pasywny, dwa razy mocniejszy na 5 s."],
+"Bicie w blok":["Cios daje combo i 1,1% mocy. Przy 3 Pierce zadaje też 3153 Bleed od razu."],
+"Ciężki atak":["Zużywa wszystkie Pierce i Bulwark: przeciwnik częściej blokuje przez 1,2 s za każdy, ale blok ma słabszy."],
+"Obrona":["Do 90% szans zdjąć debuff bez obrażeń, im lepszy blok.","Combo jest chronione na pierwszy otrzymany cios."]},
+["Podwójne combo i 3 zapasowe uniki. Koniec serii w blok włącza jeden na 1 s.","Fury na 13 s: +1126 ataku za każdy Pierce i Bulwark, w blok podwójnie. W tym czasie premie stoją.","Przeciwnik blokuje częściej przez 10 s, a jego blok słabnie o 1500. Valkyrie dostaje ochronę combo i 3 uniki."],
+"Już jeden Pierce daje Grit, a jeden Bulwark odporność na Stun.",
+[["Misty Knight","Przy równych Pierce i Bulwark ma Unstoppable podczas ładowania ciężkiego ataku."],["Thor (Ragnarok), Korg, Hulk (Ragnarok)","Zaczyna z jednym Bulwark."],["Odin, Hela","21% bloku za każdego."],["Hulkling, Masacre","Pierce mocniejszy o 10%."]],
+["Przeciwnicy grający w obronie","Science z debuffami","Nody zabierające ładunki za trafienia w ciało"],
+["Zbierz 30 combo i 3 Pierce.","Zakończ serię lekkim i zejdź w dół dla 3 Bulwark.","Użyj ciężkiego ataku, żeby przeciwnik stanął w bloku, albo SP2 dla Fury.","Bij bez przerwy w blok."],
+{tips:["Najwięcej daje, gdy masz naraz 3 Pierce i 3 Bulwark."],bad:[["Postacie odporne na Bleed","brak obrażeń z cięcia przez blok","w"],["Postacie z Auto-Block i idealnym blokiem","karzą bicie w blok","w"]]});
+
+W("Attuma","Obniżanie jego Ability Accuracy działa odwrotnie, więc sam nakłada na siebie Concussion, żeby zyskać.",
+"Wojownik z podwodnego Talokanu, który strzeże ludu króla Namora.",
+["Zyskuje na osłabianiu Ability Accuracy","Unstoppable przy pełnym nawodnieniu","Silny obrońca"],
+["Podnoszenie Ability Accuracy","Pasywny Stun","Leczy się w 25% normalnej siły"],
+{"Odwrócone działanie":["Osłabienie zdolności je wzmacnia i na odwrót.","Gdy szansa przekracza 100%, nadwyżka to szansa na następne wyzwolenie."],
+"Concussion":["Ciężki atak lub otrzymany Stun zamienia jeden debuff bez obrażeń na Concussion 50% na 25 s. Bez debuffa zabiera nawodnienie."],
+"Hydration (maks. 20)":["Dają ją specjale. Każda to +237 ataku i lepsze leczenie. Schną po jednej w 7 s.","Od 10: odporność na Incinerate i 2250 szansy na krytyk. Od 19: stałe Unstoppable.","Shock i Incinerate zabierają po jednej, a Coldsnap przyspiesza schnięcie."],
+"Kolczasta skóra":["Cios z kontaktem ma 25% szans zadać przeciwnikowi 870.","Evade przeciwnika poniżej jednego paska mocy daje 10% mocy i Unstoppable na 0,5 s."]},
+["3 nawodnienia i True Accuracy na 7 s.","2 pewne nawodnienia i kolejne dzięki nadwyżce. Trafienia mają 50% szans na 37 siły krytyka, a to zatrzymuje Concussion.","5 nawodnień i Bleed 5933 w 20 s. Odporny dostaje słabszą odporność fizyczną o 964."],
+"Zaczyna z Concussion, które stoi do następnego. Bleed na nim słabszy o 90%. Skóra rani też przy jego ciosach i o 17,5% mocniej za każdy Bleed w walce.",
+[["Toad, Man-Thing","Parry może dać do 10 nawodnień."],["Namor","Bleed mocniejszy o 20%."],["Wasp, Invisible Woman, Phoenix","15% więcej mocy z uniku przeciwnika."],["Juggernaut, Titania, Thing, Hulk, Absorbing Man","20% ataku przy przewadze klasy."]],
+["Przeciwnicy osłabiający Ability Accuracy","Przeciwnicy z Evade i Auto-Block","Obrona"],
+["Nałóż na siebie Concussion ciężkim atakiem.","Zbierz moc i użyj SP2 lub SP3 dla nawodnienia.","Od 10 bij krytykami, a przy 19 wchodź bez obaw.","Odnawiaj specjalem, zanim wyschnie."],
+{good:[["Postacie obniżające Ability Accuracy","tylko go wzmacniają","w"]],bad:[["Postacie karzące nieudane zdolności","działają na niego","w"],["Postacie bez kontaktu","omijają jego skórę","w"]]});
+
+W("Mantis","Stoi spokojnie i miesza przeciwnikowi w głowie, a potem usypia go i ładuje ogromny specjal.",
+"Mistrzyni sztuk walki i empatka, która odczytuje i zmienia uczucia innych.",
+["Bardzo mocno osłabia Science","Usypia nawet na 4 s","Wielki SP2 z pewnych krytyków"],
+["Prawie brak obrony","Upadek psuje plan","Wymaga cierpliwości"],
+{"Tranquilize":["Gdy nic nie robisz, Mantis stoi. Obniża wtedy zdolności przeciwnika i leczenie o 25%, a u Science o 100%. Po ruchu trwa jeszcze 1 s.","Dwa szybkie bloki włączają lub wyłączają stanie."],
+"Mixed Emotions (maks. 20)":["Odskok po 1., 2. lub 3. lekkim nakłada Infuriate na 7 s. Przechwycenie wtedy daje 2.","Seria zakończona lekkim nakłada Intimidate na 7 s. Każdy cios w blok daje 1.","Nieudany debuff Science pod Tranquilize też daje 1. Każda zabiera 79 bloku."],
+"Ciężki atak":["Z bliska zamienia emocje w sen od 0,5 do 4 s.","Ładowanie zbiera do 10 Fury po 1538, które zostają na 5 s po puszczeniu."]},
+["Po 14 s usypia przeciwnika na 2 s. Zdejmuje 2 debuffy lub chroni przed następnymi. Każdy usunięty daje 2 emocje.","Użyty podczas ciężkiego ataku ma same krytyki.","Tranquilize 100% jako debuff na 26 s, także poza Science."],
+"Słabsze Tranquilize rośnie do 50%. Każda nowa emocja zatrzymuje go na 1,2 s.",
+[["Rocket Raccoon","Z Cruelty ma 350 szansy na krytyk."],["Drax","Sen dłuższy o 0,5 s."],["Gamora, Star-Lord","Infuriate i Intimidate dłuższe o 2 s."],["Psycho-Man","25% szans na dodatkową emocję."]],
+["Science ze zdolnościami i leczeniem","Przeciwnicy, którzy dużo blokują","Szybkie kończenie walk"],
+["Odskocz po lekkim ciosie i przechwyć rozzłoszczonego.","Nałóż Intimidate i bij w blok.","Przy wielu emocjach podejdź i ładuj ciężki atak: przeciwnik zaśnie.","Przejdź z naładowanego ataku w SP2."],
+{good:[["Science z Regeneration","Tranquilize praktycznie je wyłącza","w"]],bad:[["Mutanci","przewaga klasy, a osłabienie tylko 25 do 50%","w"]]});
+}

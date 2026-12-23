@@ -1,0 +1,77 @@
+// Opisy własne na podstawie danych z wiki i oficjalnych opisów. Liczby: 6★, najwyższa ranga, sygnatura 200.
+{
+const W = (...a) => KODEKS.wpis(...a);
+
+W("Namor","Im bardziej mu nie wychodzi, tym jest groźniejszy. Zbiera gniew i wybucha serią prawie darmowych specjali.",
+"Król Atlantydy i jeden z pierwszych mutantów. Dumny, porywczy i zawsze gotowy bronić swojego ludu.",
+["Seria specjali w trybie Imperius Rex","Zyskuje na odporności przeciwnika na Bleed i Stun","Po przebudzeniu odsyła obrażenia zwrotne"],
+["Roboty odporne na Bleed","Zabieranie mocy kończy jego tryb","Trzeba się rozpędzić"],
+{"Outrage (maks. 30)":["Jeden co 3 s. Każdy Stun na Namorze skraca ten czas o 0,5 s.","Dodatkowy za Bleed lub Incinerate na nim, nieudany własny Bleed lub Stun i za Purify przeciwnika.","Nieudany Bleed na robocie nic nie daje."],
+"Imperius Rex":["Przy 15 Outrage odskocz i trzymaj blok 1,2 s: dostaniesz pasek mocy. Przy 30 tryb włącza się sam z 95% mocy.","Specjale są o 90% tańsze i nawet o 240% mocniejsze.","Moc stale ucieka, a każdy specjal to przyspiesza. Zero mocy kończy tryb i kasuje Outrage.","Ciężki atak zamienia 15 Outrage na pasek mocy."],
+"Bleed":["Średni cios ma 60% szans na 1190 w 6 s."]},
+["Trafienia mają 50% szans na Bleed 3965 w 8 s. W trybie zbiera podwójny Outrage.","Trafienia mają 50% szans na Stun 2,5 s. W trybie jest Unblockable.","Fury +11 895 ataku na 20 s, a trafiony specjalami przeciwnik nie zyskuje mocy."],
+"Podczas własnego ataku nie dostaje żadnych obrażeń, a po serii odsyła je przeciwnikowi jako energię.",
+[["Kingpin, Black Panther, King Groot","Każdy żywy członek daje składowi 12% siły specjala."],["Beast, Drax, Hulk","Każdy żywy członek daje składowi 8% ataku."],["Moon Knight","Zależnie od fazy księżyca dostaje moc z ciosów albo 15% ataku."]],
+["Przeciwnicy z obrażeniami zwrotnymi","Przeciwnicy odporni na Bleed i Stun, ale nie roboty","Szybkie kończenie walk"],
+["Bij średnimi ciosami i czekaj na 30 Outrage.","W trybie zacznij od SP1, żeby odzyskać Outrage.","Potem strzelaj SP2, dopóki masz moc.","Gdy moc się kończy, a masz 15 Outrage, uderz ciężkim atakiem."],
+{tips:["Każdy specjal leczy 3% brakującego zdrowia."],good:[["Korg","po przebudzeniu odsyła mu obrażenia zwrotne","w"]],bad:[["Roboty","nie ładują Outrage przez odporność na Bleed","w"],["Postacie z Power Drain","przerywają Imperius Rex","w"]]});
+
+W("Sunspot","Zaczyna walkę z pełnym słońcem i spala je przy każdym ciosie. Podpalony przeciwnik oznacza idealny blok.",
+"Roberto da Costa, brazylijski milioner i przywódca New Mutants, zasilany energią słoneczną.",
+["Ogromne obrażenia od początku","Pewne idealne bloki","Moc nawet wtedy, gdy Incinerate się nie uda"],
+["Shock wyłącza Flare State","Zależy od Incinerate","Zapas ładunków się kończy"],
+{"Solar Charges (80, z sygnaturą 120)":["Zaczyna z pełnym zapasem. Jeden znika co 3 s.","Każdy cios zużywa po jednym za poziom Flare State i zyskuje +1790 ataku za każdy.","Próba podpalenia Sunspota daje mu 5 ładunków."],
+"Flare State (maks. 10)":["Trwa, dopóki są ładunki. SP1 podnosi poziom, a Shock kasuje wszystko."],
+"Incinerate":["Każdy zużyty ładunek podpala: 358 w 5 s. Osłabia też blok przeciwnika.","Nieudane podpalenie oddaje ładunek i 10% paska, a Purify po ładunku za każdy zdjęty efekt i też 10%."],
+"Obrona":["Parry na podpalonym zamienia całą jego serię lub specjal w idealne bloki. Każdy zużywa jeden Incinerate.","Trzymanie ciężkiego ataku zdejmuje Incinerate co 0,18 s i oddaje zasoby."]},
+["Poziom Flare State w górę. Podpalenia trwają 9 s dłużej.","Zużywa do 15 ładunków. Każdy poziom Flare State to +200% siły tego ataku.","Odzyskuje wszystkie ładunki, a za każde 20 podpala: 3580 w 12 s."],
+"Limit ładunków większy o 40.",
+[["Cable, Warlock","Zdolności Mutantów podczas specjali działają o 60% pewniej."],["Mephisto, Hela","325 szansy na krytyk dla składu."],["Magik, Beast, Cyclops (New Xavier School), Colossus","330 pancerza dla składu."],["Captain America, Iron Man (Infinity War), Iron Man","Avengers walczący z Villain lepiej znoszą obrażenia w czasie."]],
+["Szybkie kończenie walk","Specjale trudne do uniknięcia","Przeciwnicy odporni na Incinerate"],
+["Zaatakuj od razu i trzymaj podpalenia.","Użyj SP1 dwa lub trzy razy, żeby podnieść Flare State.","Specjal przeciwnika przyjmij na Parry.","Zakończ SP2, zanim zabraknie ładunków."],
+{tips:["Przed SP2 zostaw przynajmniej 15 ładunków."],bad:[["Postacie z Shock","wyłączają Flare State","w"]]});
+
+W("Wolverine (Weapon X)","Obrywa, zbiera wściekłość i na chwilę staje się nie do zatrzymania: wszystkie ciosy są Unblockable.",
+"Logan zaraz po eksperymencie, w którym oblano mu szkielet adamantium. Działa na instynkcie.",
+["Unblockable i Unstoppable w szale","Leczenia prawie nie da się osłabić","Karze za Evade i Miss"],
+["Heal Block","Slow","Nie ma pancerza"],
+{"Rage":["Jeden za otrzymany cios, nieudaną własną zdolność i Purify przeciwnika. Miss lub Evade daje 2.","Przy 25 wpada w szał. Specjal przy 15 lub więcej włącza go wcześniej."],
+"Berserk Rage":["Na początku 4 s Unstoppable, w których Rage nie spada.","+4119 ataku, ciosy Unblockable i odporność na Stun.","Otrzymany cios leczy się w całości w 5 s i daje Fury +6179.","Po szale musi odczekać 20 s, z sygnaturą 13 s."],
+"Bez szału":["50% szans na Bleed 618 w 5 s, a od 10 Rage zawsze.","Otrzymany cios ma 50% szans wyleczyć 40% obrażeń."],
+"Ciężki atak":["Ładowanie daje Unstoppable na 1,5 s, raz na 10 s.","Poniżej 10 Rage podwaja ich liczbę i odświeża Bleed."]},
+["Bleed 4119 w 5 s. W szale +2060 ataku.","W szale każde trafienie zatrzymuje spadek Rage na 1 s. Poza nim do +3089 ataku.","Od razu włącza szał i nakłada Bleed 4119 w 15 s."],
+"Szał wraca 7 s szybciej. Na starcie leczy do 8036 zdrowia, zależnie od Rage z poprzedniej walki.",
+[["Kang, Thanos, Goldpool","Zaczyna z 5 Rage."],["Sabretooth","Bleed mocniejszy o 15%."],["Wolverine, Old Man Logan, Wolverine (X-23)","15% ataku podczas leczenia z buffa."]],
+["Przeciwnicy z Evade i Miss","Przeciwnicy, którzy dużo blokują","Długie questy"],
+["Bij, aż zbierzesz kilka Rage, i podwój je ciężkim atakiem.","Przy 15 Rage użyj SP1 albo SP2, żeby wejść w szał.","Atakuj bez przerwy, także w blok.","SP2 zostaw na środek szału, żeby go przedłużyć."],
+{good:[["Postacie z Evade i Miss","każde daje Rage i Unstoppable","w"]],bad:[["Postacie z Heal Block","zostawiają go bez leczenia","w"],["Postacie ze Slow","ograniczają Unstoppable","w"]]});
+
+W("Storm (Pyramid X)","Przed walką wybierasz burzę: lodowa broni i dodaje specjale, błyskawiczna ogłusza.",
+"Ororo z mrocznej rzeczywistości, w której czci Apocalypse i służy jego Pyramid X.",
+["Bardzo mocne specjale","60% szans, że zwykły cios przeciwnika trafi słabiej","Unblockable przy 6 Prowess"],
+["Power Lock i Power Drain","Nullify","Niskie zdrowie"],
+{"Burze":["Ice: odporność na Coldsnap i Frostbite oraz 60% szans na Glancing przy zwykłych ciosach przeciwnika.","Lightning: Shock na niej nic nie robi, a każdy Prowess to 2% szans ogłuszyć ciosem, do 16%.","Power Lock i Power Drain wyłączają je na 8 s.","Po upadku druga burza włącza się na 12 s."],
+"Prowess (maks. 12)":["Gdy ktokolwiek zapełni pasek, każda burza daje jeden: 40% siły następnego specjala.","Pierwsze 3 są stałe, następne trwają 10 s. Przy 6 specjal jest Unblockable przez 1,8 s."],
+"Ciężki atak przed specjalem":["Przytrzymaj ciężki atak i przejdź prosto w specjal: do 100% dodatkowej siły."],
+"Przeciw Purify":["Zdjęty Stun wraca jako pasywny na 2 s."]},
+["Slow na czas ataku. Z lodem każde trafienie dodaje siły, a koniec nakłada Coldsnap 3326 w 14 s.","Każde trafienie to Shock 3326 w 9 s. Z błyskawicą do 90% mocniejszy, a przeciwnik zyskuje mniej mocy.","Druga burza na 35 s, a gdy obie już trwają, +6237 ataku."],
+"Poniżej 30% zdrowia działają obie burze naraz.",
+[["Storm","Druga burza z SP3 trwa 8 s dłużej."],["Bishop","Prowess trwają 4 s dłużej."],["Jabari Panther, Sorcerer Supreme, Silver Centurion","Nullify przeciwnika działa o połowę rzadziej."],["Wolverine, Colossus, Bishop","Specjale Mutantów mocniejsze o 12%."]],
+["Bossowie o dużym zdrowiu","Przeciwnicy z zimnem lub Shock","Postacie Skill"],
+["Zbierz 3 stałe Prowess, zapełniając paski.","Użyj SP3, żeby mieć obie burze.","Ładuj następne Prowess do 6.","Przytrzymaj ciężki atak i przejdź w SP2."],
+{tips:["Zwykłe ciosy zadają energię, ale nadal mają kontakt."],bad:[["Postacie z Power Lock lub Power Drain","wyłączają burze","w"],["Postacie z Nullify","kasują Prowess","w"]]});
+
+W("Platinumpool","Losuje karty przed walką, więc każda wygląda inaczej. Dobre rozdanie potrafi go zmienić nie do poznania.",
+"Kolejne wcielenie Wade'a Wilsona, tym razem w platynie i z własną talią kart.",
+["Wiele różnych premii","Bleed","Leczenie awaryjne"],
+["Loteria","Heal Block"],
+{"Karty (maks. 6)":["Trzy na start, a następne po dokończonym tańcu w SP2. Po upadku ma 25% szans na kartę.","Zwykłe: 354 ataku, 20% leczenia, 30% krótszy Stun na nim i dłuższy na przeciwniku, 75% paska w 20 s albo 15% siły specjala.","Brown Pants to kara na 8 s: słabszy blok, krytyk i zysk mocy. Trafia się dopiero przy dobieraniu w walce."],
+"Najciekawsze karty":["Throwing Fists: do 200% siły specjala z combo i Unblockable na 3 s co 15 ciosów.","Mode Mixer: co 10 s inny typ ataku ma +8855, a reszta jest o 80% słabsza.","Payback: po 7 s bez ciosu przez 5 s zapisuje obrażenia, potem je leczy i oddaje jako Bleed.","Sumopool: Unstoppable przeciw końcówkom specjali i Fury w rogu."],
+"Reszta":["Zwykłe ciosy zatrzymują Bleed na 1 s.","Ciężki atak daje 25% Prowess na 10 s.","Raz na walkę, poniżej 35% zdrowia, leczy 6429 w 8 s."]},
+["Bleed 4250 w 16 s.","Krwawiącego ogłusza na 2 s. Dokończony taniec daje kartę, a pierwszy przerwany 4018 leczenia.","Bleed 5844 w 32 s i trzy zupełnie nowe karty."],
+"Zwykłe karty mocniejsze o 60% i mała szansa na kartę legendarną.",
+[["Star-Lord","Częściej trafia się Throwing Fists."],["Rogue","Częściej trafia się Blood Drive."],["Magik","Częściej trafia się Payback."],["Joe Fixit","Mode Mixer mocniejszy o 30%."]],
+["Zabawa i luźne questy","Przeciwnicy bez odporności na Bleed"],
+["Sprawdź karty na początku walki i dopasuj do nich ataki.","Nałóż SP1, a potem przedłużaj Bleed zwykłymi ciosami.","SP2 użyj w krwawiącego: ogłuszenie pozwoli dokończyć taniec.","Przy złych kartach użyj SP3."],
+{tips:["Na ostatnim nodzie questa nie trafisz karty epickiej."],bad:[["Postacie odporne na Bleed","zabierają większość obrażeń ze specjali","w"],["Postacie z Heal Block","blokują leczenie","w"]]});
+}
